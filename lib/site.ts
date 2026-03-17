@@ -1,14 +1,13 @@
 export const siteConfig = {
-  name: "Your Name",
-  title: "Your Name | Developer Portfolio",
+  name: "Varit J Patel",
+  title: "Varit J Patel | Product Engineer (Frontend)",
   description:
-    "Production-ready portfolio starter built with Next.js App Router, Tailwind, and MDX blog support.",
+    "Product-focused frontend engineer with 14+ years of experience building scalable web applications, internal tools, and developer platforms.",
   url: "https://example.com",
   ogImage: "/og-image.png",
   links: {
-    github: "https://github.com/your-handle",
-    twitter: "https://x.com/your-handle",
-    linkedin: "https://linkedin.com/in/your-handle"
+    github: "https://github.com/varit05",
+    linkedin: "https://www.linkedin.com/in/varit05/"
   }
 };
 

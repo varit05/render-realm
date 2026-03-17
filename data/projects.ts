@@ -10,24 +10,23 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    slug: "analytics-dashboard",
-    title: "Analytics Dashboard",
-    summary: "A real-time dashboard for product and growth metrics.",
+    slug: "parasdham-platform",
+    title: "Parasdham.org",
+    summary: "Cloud-native volunteer platform built with Vue and Firebase (Aug 2021 - Aug 2022).",
     description:
-      "Built a multi-tenant analytics dashboard with role-based permissions, custom KPI cards, and event drill-downs.",
-    stack: ["Next.js", "TypeScript", "Tailwind", "PostgreSQL"],
-    href: "https://example.com/dashboard",
-    repo: "https://github.com/your-handle/analytics-dashboard"
+      "Designed and developed a cost-efficient digital platform supporting around 50k users during COVID.",
+    stack: ["Vue", "Firebase", "Cloud"],
+    href: "https://parasdham.org",
   },
   {
-    slug: "ai-notes",
-    title: "AI Notes",
-    summary: "A markdown-first knowledge app with semantic search.",
+    slug: "tree-irrigation-app",
+    title: "Tree Irrigation Application",
+    summary: "End-to-end full-stack product development for field operations (Oct 2018 - Aug 2019).",
     description:
-      "Designed a note-taking product with local-first editing, vector search, and smart summaries for long-form writing.",
-    stack: ["Next.js", "MDX", "OpenAI API", "Drizzle"],
-    repo: "https://github.com/your-handle/ai-notes"
-  }
+      "Led feature development for Planting, Notifications, Login, and Signup flows as a full stack engineer.",
+    stack: ["JavaScript", "Frontend", "Backend", "Product Engineering"],
+    href: "https://github.com/ti-app",
+  },
 ];
 
 export function getProjectBySlug(slug: string) {

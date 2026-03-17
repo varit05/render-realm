@@ -12,13 +12,13 @@ Simple production-ready portfolio starter with:
 ## 1) Install dependencies
 
 ```bash
-npm install
+pnpm install
 ```
 
 ## 2) Run locally
 
 ```bash
-npm run dev
+pnpm run dev
 ```
 
 ## 3) Customize

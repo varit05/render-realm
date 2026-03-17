@@ -7,6 +7,7 @@ type BlogFrontmatter = {
   excerpt: string;
   date: string;
   tags?: string[];
+  canonicalUrl?: string;
 };
 
 export type BlogPost = BlogFrontmatter & {
